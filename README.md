@@ -44,3 +44,24 @@ gives you an image, it is real.
 
 Strong's (1890) and Abbott-Smith (1922) are public domain. This derived work is
 released under **Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)**.
+
+---
+
+## Part of Every Promise
+
+This is one of several open datasets behind **[Every Promise](https://everypromisebible.com)** —
+a Bible app built on a Greek–English interlinear where every English word is
+anchored to the specific Greek word it renders. Tap a word, and the lexicon
+opens on *that* word.
+
+| | |
+|---|---|
+| **The app and its data** | [Every-Promise-Bible](https://github.com/EveryPromiseBible/Every-Promise-Bible) |
+| **Thayer's Lexicon** | [Every-Promise-Thayers](https://github.com/EveryPromiseBible/Every-Promise-Thayers) |
+| **Word Pictures** | [Every-Promise-Word-Pictures](https://github.com/EveryPromiseBible/Every-Promise-Word-Pictures) |
+| **The Thirteenth Disciple** | [Every-Promise-Thirteenth-Disciple](https://github.com/EveryPromiseBible/Every-Promise-Thirteenth-Disciple) |
+
+Read it at **[everypromisebible.com](https://everypromisebible.com)**, or find
+*Every Promise* on Google Play. Everything is open source — the app, the four
+texts, the lexicons, the hymnal, the tools that built every file, and the commit
+history recording each correction and the reason for it.
